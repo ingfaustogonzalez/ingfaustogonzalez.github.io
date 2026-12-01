@@ -1,8 +1,35 @@
-/* CSS styles here... */
+/* ==============================
+   COLOR PALETTE
+   ============================== */
+
+:root {
+  --color-background: #f6f6f6; /* Light gray page background */
+  --color-surface: #fff; /* White project cards */
+  --color-navy: #123; /* Headings and body text */
+  --color-muted: #666; /* Secondary text */
+  --color-accent: #06f; /* Blue buttons and links */
+  --color-dark: #036; /* Footer and code panel */
+  --color-border: #ccc; /* Borders and dividers */
+  --color-blue-light: #9cf; /* Highlights and badges */
+  --color-blue-soft: #def; /* Pale blue panels */
+}
+
+/* ==============================
+   GLOBAL STYLES
+   ============================== */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-  background: #00f;
+body {
+  background-color: var(--color-background);
+  color: var(--color-navy);
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.5em;
+  line-height: 1.6;
+  font-optical-sizing: auto;
 }

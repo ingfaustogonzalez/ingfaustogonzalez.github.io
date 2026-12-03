@@ -35,6 +35,12 @@ body {
   font-optical-sizing: auto;
 }
 
+/* This rule gives links a visible outline when they receive focus in situations such as keyboard navigation */
+a:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 5px;
+}
+
 h1,
 h2,
 h3,
@@ -45,6 +51,49 @@ button,
   font-family: "Montserrat", sans-serif;
 }
 
-.blue {
+/* ==============================
+   HEADER AND NAVIGATION
+   ============================== */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em;
+  background-color: var(--color-surface);
+  border-bottom: 2px solid var(--color-border);
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo img {
+  display: block;
+  width: auto;
+  height: 150px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--color-navy);
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.nav-links > li + li::before {
+  content: "|";
+  margin-right: 1.2em;
+  margin-left: 1.2em;
   color: var(--color-accent);
 }

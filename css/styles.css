@@ -18,10 +18,15 @@
    GLOBAL STYLES
    ============================== */
 
-* {
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+html {
   scroll-behavior: smooth;
 }
 
@@ -35,10 +40,8 @@ body {
   font-optical-sizing: auto;
 }
 
-/* This rule gives links a visible outline when they receive focus in situations such as keyboard navigation */
-a:focus-visible {
-  outline: 3px solid var(--color-accent);
-  outline-offset: 5px;
+section:nth-of-type(even) {
+  background-color: #eef3f8;
 }
 
 h1,
@@ -51,6 +54,81 @@ button,
   font-family: "Montserrat", sans-serif;
 }
 
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+/* This rule gives links a visible outline when they receive focus in situations such as keyboard navigation */
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 5px;
+}
+
+/* ==============================
+   PAGE GRID — 12 COLUMNS
+   ============================== */
+
+#grid-container {
+  display: grid;
+  width: 100%;
+  min-height: 100vh;
+
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-rows: minmax(100px, auto);
+
+  grid-template-areas:
+    "hder hder hder hder hder hder hder hder hder hder hder hder"
+    "hero hero hero hero hero hero hero hero hero hero hero hero"
+    "abut abut abut abut abut abut abut abut abut abut abut abut"
+    "proj proj proj proj proj proj proj proj proj proj proj proj"
+    "skil skil skil skil skil skil skil skil skil skil skil skil"
+    "cont cont cont cont cont cont cont cont cont cont cont cont"
+    "fter fter fter fter fter fter fter fter fter fter fter fter";
+}
+
+main {
+  display: contents;
+}
+
+/* ==============================
+   GRID AREA ASSIGNMENTS
+   ============================== */
+
+header {
+  grid-area: hder;
+}
+
+#home {
+  grid-area: hero;
+}
+
+#about {
+  grid-area: abut;
+}
+
+#projects {
+  grid-area: proj;
+}
+
+#skills {
+  grid-area: skil;
+}
+
+#contact {
+  grid-area: cont;
+}
+
+footer {
+  grid-area: fter;
+}
+
 /* ==============================
    HEADER AND NAVIGATION
    ============================== */
@@ -59,6 +137,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 1rem;
   padding: 1em;
   background-color: var(--color-surface);
   border-bottom: 2px solid var(--color-border);
@@ -91,27 +170,13 @@ header {
   text-decoration: underline;
 }
 
+.nav-links > li {
+  white-space: nowrap;
+}
+
 .nav-links > li + li::before {
   content: "|";
   margin-right: 1.2em;
   margin-left: 1.2em;
   color: var(--color-accent);
-}
-
-/* ==============================
-   MAIN GRID
-   ============================== */
-
-#grid-container {
-  display: grid;
-  width: 100%;
-  grid-template-columns: repeat(12, 1fr);
-  grid-auto-rows: minmax(100px, auto);
-  /* grid-template-areas:
-    ""
-    ""; */
-}
-
-#grid-container > p {
-  overflow-wrap: anywhere;
 }

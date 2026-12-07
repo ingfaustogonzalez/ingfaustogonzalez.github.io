@@ -4,111 +4,64 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <title>Fausto Gonzalez | Portfolio</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap"
       rel="stylesheet"
     />
 
     <link rel="icon" type="image/svg+xml" href="assets/images/logo-icon.svg" />
-
     <link rel="stylesheet" href="css/styles.css" />
-
-    <title>Fausto Gonzalez | Portfolio</title>
+    <script src="js/script.js" defer></script>
   </head>
+
   <body>
-    <header>
-      <div class="logo">
-        <a href="index.html">
+    <div id="grid-container">
+      <header>
+        <a class="logo" href="#home">
           <img src="assets/images/logo.svg" alt="Fausto Gonzalez - Home" />
         </a>
-      </div>
 
-      <nav>
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
 
-    <div id="grid-container">
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse, suscipit.
-        Id explicabo, provident magnam totam architecto soluta fugit repudiandae
-        eius sequi ipsa voluptas sapiente. Similique ipsam harum eligendi sequi!
-        Optio?
-      </p>
-      <p>
-        Enim provident nisi voluptate delectus illo consectetur, commodi quasi
-        veritatis quaerat aperiam ex est tenetur quia asperiores magni nostrum
-        eius, vero placeat similique dolores eligendi eos? Aliquid officia vitae
-        asperiores?
-      </p>
-      <p>
-        Quas tempore perspiciatis tempora alias reprehenderit aut dolorum
-        delectus architecto esse a, cum natus assumenda distinctio quidem
-        blanditiis ipsum cupiditate! Soluta voluptatum vel dolores minus sequi
-        reprehenderit illum odit animi.
-      </p>
-      <p>
-        In, optio praesentium recusandae, possimus reiciendis voluptatum facilis
-        deleniti amet magnam voluptatibus obcaecati iusto! Quia, eos voluptates
-        illum voluptas unde fugit eius ratione ducimus nulla, quas inventore
-        quidem ipsum eveniet.
-      </p>
-      <p>
-        Nemo molestiae asperiores eligendi minus sit tempora? A molestias
-        consectetur, facere deserunt explicabo excepturi soluta? Sed numquam
-        odio modi consequatur asperiores! Assumenda rerum culpa itaque deserunt
-        distinctio, magnam iusto quaerat.
-      </p>
-      <p>
-        Totam facere tenetur distinctio nihil inventore officiis! Rem quos id
-        rerum quia, dolores optio consectetur nobis illo at corrupti quaerat?
-        Ipsam quidem perferendis itaque omnis tempora. Repudiandae minus nemo
-        sequi?
-      </p>
-      <p>
-        Ea fuga nam dolorem! Est, autem cumque. Esse beatae unde perferendis
-        laborum. Iure, odio officiis! Accusantium expedita voluptatem facilis
-        beatae totam atque ut praesentium nobis, at debitis perspiciatis quis
-        fugit!
-      </p>
-      <p>
-        Illum, autem voluptate facere numquam quam veritatis inventore
-        consequatur cupiditate! Architecto ducimus animi eveniet sapiente
-        minima, est similique impedit, adipisci quasi atque veritatis provident
-        quas, cupiditate sunt laboriosam pariatur fugiat.
-      </p>
-      <p>
-        Id eveniet ipsa fugit cupiditate rerum amet dolor impedit. Provident,
-        voluptatem quidem quae atque perspiciatis nemo, tempora quos, maiores
-        tempore quod deserunt? Modi expedita laudantium quos obcaecati nihil
-        fugit ex?
-      </p>
-      <p>
-        Maiores repellendus quo nemo mollitia temporibus, amet accusantium odit
-        molestiae et inventore sunt id. Distinctio quae eaque quidem, pariatur
-        veniam non perspiciatis sequi, doloribus dicta sit libero architecto
-        numquam? Numquam!
-      </p>
-      <p>
-        Dignissimos odit eum optio laboriosam labore magni recusandae aliquid
-        omnis, quam consequatur cum tempora ex facere? Aut doloribus inventore
-        qui atque? Veritatis magnam voluptas, ducimus nam perspiciatis ut nulla
-        deleniti.
-      </p>
-      <p>
-        Dolorum rem commodi, voluptate optio ipsa eos consequatur aspernatur
-        esse laboriosam laborum, quis tempora aut fugiat, nisi cupiditate sed?
-        Amet, dolore accusantium facere culpa minus eaque incidunt rerum velit
-        veritatis!
-      </p>
+      <main>
+        <section id="home">
+          <!-- <p class="hero-eyebrow">Front-end &amp; Back-end Developer</p>
+          <h1 id="hero-title">
+            Engineering ideas into software and solutions.
+          </h1>
+          <p class="hero-subhead">
+            Hi, I'm Fausto Gonzalez, a software developer focused on front-end
+            and back-end development. I build web applications with JavaScript,
+            Python, and Django, bringing a problem-solving mindset shaped by
+            engineering and teaching to turn ideas into practical, efficient
+            software.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects">Explore my work</a>
+            <a href="assets/Fausto-Gonzalez-Resume.pdf" download
+              >Download résumé (PDF)</a
+            >
+          </div> -->
+        </section>
+        <section id="about"></section>
+        <section id="projects"></section>
+        <section id="skills"></section>
+        <section id="contact"></section>
+      </main>
     </div>
   </body>
 </html>

@@ -28,7 +28,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 220px; /* REVIEW: Adjust this value based on the height of your sticky header */
+  scroll-padding-top: 200px; /* REVIEW: Adjust this value based on the height of your sticky header */
 }
 
 body {

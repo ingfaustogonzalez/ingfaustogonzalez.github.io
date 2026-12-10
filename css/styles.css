@@ -209,6 +209,7 @@ header {
   grid-area: h-eb;
   justify-self: start; /* Keep the badge as wide as its text and padding. */
 
+  font-size: 1.25rem; /* 1.25 x 16px = 20px */
   background-color: var(--color-blue-light);
   padding: 0.25em 0.75em;
   border-radius: 1em;

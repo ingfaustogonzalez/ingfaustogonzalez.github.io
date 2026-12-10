@@ -192,22 +192,40 @@ header {
    HERO
    ============================== */
 
+#home {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+
+  grid-template-areas:
+    "h-eb h-cd"
+    "h-tl h-cd"
+    "h-sh h-cd"
+    "h-bt h-cd"
+    "h-lc    .";
+}
+
 .hero-eyebrow {
+  grid-area: h-eb;
 }
 
 .hero-title {
+  grid-area: h-tl;
 }
 
 .hero-subhead {
+  grid-area: h-sh;
 }
 
 .hero-buttons {
+  grid-area: h-bt;
 }
 
 .hero-code {
+  grid-area: h-cd;
 }
 
 .hero-location {
+  grid-area: h-lc;
 }
 
 /* ==============================

@@ -67,6 +67,9 @@ a:visited {
 }
 
 @media (hover: hover) {
+  /* @media (hover: hover) is a CSS media query that checks whether the 
+  user's primary input device can smoothly hover over elements.
+  It prevents "sticky" hover states on mobile. */
   a:hover {
     color: var(--color-dark);
     text-decoration-thickness: 3px;
@@ -106,9 +109,11 @@ a:focus-visible {
   background-color: var(--color-blue-light);
 }
 
-.button-primary:hover {
-  color: var(--color-navy);
-  background-color: var(--color-blue-soft);
+@media (hover: hover) {
+  .button-primary:hover {
+    color: var(--color-navy);
+    background-color: var(--color-blue-soft);
+  }
 }
 
 /* Secondary: white text on very dark navy */
@@ -118,9 +123,11 @@ a:focus-visible {
   background-color: var(--color-navy);
 }
 
-.button-secondary:hover {
-  color: var(--color-surface);
-  background-color: var(--color-dark);
+@media (hover: hover) {
+  .button-secondary:hover {
+    color: var(--color-surface);
+    background-color: var(--color-dark);
+  }
 }
 
 /* Keyboard focus for both <a> and <button> */

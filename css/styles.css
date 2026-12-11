@@ -66,9 +66,11 @@ a:visited {
   text-underline-offset: 0.25em;
 }
 
-a:hover {
-  color: var(--color-dark);
-  text-decoration-thickness: 3px;
+@media (hover: hover) {
+  a:hover {
+    color: var(--color-dark);
+    text-decoration-thickness: 3px;
+  }
 }
 
 /* This rule gives links a visible outline when they receive focus in situations such as keyboard navigation */
@@ -164,9 +166,11 @@ header {
   font-weight: 600;
 }
 
-.nav-links a:hover {
-  color: var(--color-accent);
-  text-decoration: underline;
+@media (hover: hover) {
+  .nav-links a:hover {
+    color: var(--color-accent);
+    text-decoration: underline;
+  }
 }
 
 .nav-links > li {

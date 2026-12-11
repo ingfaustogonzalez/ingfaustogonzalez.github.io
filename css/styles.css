@@ -3,15 +3,16 @@
    ============================== */
 
 :root {
-  --color-background: #f6f6f6; /* Light gray page background */
-  --color-surface: #fff; /* White project cards */
-  --color-navy: #123; /* Headings and body text */
-  --color-muted: #666; /* Secondary text */
-  --color-accent: #06f; /* Blue buttons and links */
-  --color-dark: #036; /* Footer and code panel */
-  --color-border: #ccc; /* Borders and dividers */
-  --color-blue-light: #9cf; /* Highlights and badges */
-  --color-blue-soft: #def; /* Pale blue panels */
+  --color-background: #f6f6f6; /* Default page background */
+  --color-background-alt: #eef3f8; /* Alternating section backgrounds */
+  --color-surface: #fff; /* Cards and header; text on dark buttons */
+  --color-navy: #123; /* Headings, body text, code panel and secondary buttons */
+  --color-muted: #666; /* Secondary text on light backgrounds */
+  --color-accent: #06f; /* Text links and interactive accents */
+  --color-dark: #036; /* Footer; link and secondary button hover */
+  --color-border: #ccc; /* Borders and section dividers */
+  --color-blue-light: #9cf; /* Primary buttons, highlights and badges */
+  --color-blue-soft: #def; /* Pale blue panels and primary button hover */
 }
 
 /* ==============================
@@ -75,6 +76,55 @@ a:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 5px;
   border-radius: 0.25em;
+}
+
+/* Shared appearance for links and buttons */
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 0.75em 1.25em;
+  border: 2px solid transparent;
+  border-radius: 0.5rem;
+
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+
+  cursor: pointer;
+}
+
+/* Primary: dark text on light blue */
+.button-primary,
+.button-primary:visited {
+  color: var(--color-navy);
+  background-color: var(--color-blue-light);
+}
+
+.button-primary:hover {
+  color: var(--color-navy);
+  background-color: var(--color-blue-soft);
+}
+
+/* Secondary: white text on very dark navy */
+.button-secondary,
+.button-secondary:visited {
+  color: var(--color-surface);
+  background-color: var(--color-navy);
+}
+
+.button-secondary:hover {
+  color: var(--color-surface);
+  background-color: var(--color-dark);
+}
+
+/* Keyboard focus for both <a> and <button> */
+.button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 5px;
 }
 
 /* ==============================
@@ -157,7 +207,7 @@ header {
 
 #grid-container > section:nth-of-type(even) {
   /* REVIEW: Check if this is needed or not. */
-  background-color: #eef3f8;
+  background-color: var(--color-background-alt);
 }
 
 #grid-container > section:not(:last-of-type) {
@@ -225,6 +275,9 @@ header {
 
 .hero-buttons {
   grid-area: h-bt;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
 }
 
 .hero-code {

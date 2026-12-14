@@ -255,7 +255,8 @@ header {
 
 #home {
   display: grid;
-  grid-template-columns: 3fr 2fr;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  column-gap: clamp(1.5rem, 4vw, 4rem);
   row-gap: 2rem; /* Space between hero grid rows. */
 
   grid-template-areas:
@@ -268,7 +269,8 @@ header {
 
 .hero-eyebrow {
   grid-area: h-eb;
-  justify-self: start; /* Keep the badge as wide as its text and padding. */
+  place-self: start; /* Keep the badge at its natural width and height. */
+  text-align: center;
 
   font-size: 1.25rem; /* 1.25 x 16px = 20px */
   background-color: var(--color-blue-light);

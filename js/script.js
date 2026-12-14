@@ -1,5 +1,3 @@
-// JS code here...
-
 "use strict";
 
 $(document).ready(() => {

@@ -6,7 +6,7 @@
   --color-background: #f6f6f6; /* Default page background */
   --color-background-alt: #eef3f8; /* Alternating section backgrounds */
   --color-surface: #fff; /* Cards and header; text on dark buttons */
-  --color-navy: #123; /* Headings, body text, code panel and secondary buttons */
+  --color-navy: #123; /* Headings, body text and secondary buttons */
   --color-muted: #666; /* Secondary text on light backgrounds */
   --color-accent: #06f; /* Text links and interactive accents */
   --color-dark: #036; /* Footer; link and secondary button hover */
@@ -335,3 +335,7 @@ footer .logo img {
   filter: drop-shadow(0 0 6px #fff) drop-shadow(0 0 15px #fff)
     drop-shadow(0 0 30px #fff) drop-shadow(0 0 50px rgb(255 255 255 / 90%));
 }
+
+/* TODO: I would consider implementing active states (:active) for links (a)
+   and buttons (.button), as well as button transitions, once the
+   website is complete. */

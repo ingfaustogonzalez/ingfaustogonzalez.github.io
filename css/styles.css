@@ -144,6 +144,15 @@ a:focus-visible {
   outline-offset: 5px;
 }
 
+.eyebrow > p {
+  font-size: 1rem;
+  color: var(--color-muted);
+}
+
+.eyebrow-separator {
+  color: var(--color-accent);
+}
+
 /* ==============================
    HEADER AND NAVIGATION
    ============================== */
@@ -310,7 +319,7 @@ header {
 }
 
 /* ==============================
-   ABOUT
+   01 ABOUT
    ============================== */
 
 #about {
@@ -334,15 +343,200 @@ header {
   grid-area: a-ct;
 }
 
-.about-eyebrow > p {
-  font-size: 1rem;
-}
-
-.about-heading > h2 {
-}
-
 .about-content > p {
   margin-bottom: 1.375rem;
+}
+
+/* ==============================
+   02 PROJECTS
+   ============================== */
+
+#projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.375rem;
+  row-gap: 0.75rem;
+
+  grid-template-areas:
+    "p-eb p-eb"
+    "p-hd p-hd"
+    "p-sh p-sh"
+    "p-mc p-mc";
+}
+
+.projects-eyebrow {
+  grid-area: p-eb;
+}
+
+.projects-heading {
+  grid-area: p-hd;
+}
+
+.projects-subhead {
+  grid-area: p-sh;
+  color: var(--color-muted);
+}
+
+/* The featured card spans both columns of the Projects section. */
+.feature-project {
+  grid-area: p-mc;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+
+  margin-top: 0.75rem;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background-color: var(--color-surface);
+}
+
+/* Left panel: tinted project cover */
+.feature-project-display {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.5rem, 3vw, 3rem);
+
+  border-radius: 1rem; /* Same border-radius as in the class feature-project */
+
+  color: var(--color-surface);
+
+  --cover-tint: rgb(
+    from var(--color-dark) r g b / 85%
+  ); /* This variable (--cover-tint) refers to --color-dark with an opacity of 85% */
+
+  background-color: var(--color-dark);
+  background-image:
+    linear-gradient(var(--cover-tint), var(--cover-tint)),
+    url("../assets/images/plc-uc_cover.jpg");
+  background-size: cover;
+  background-position: left center;
+  background-repeat: no-repeat;
+}
+
+.feature-project-display-eyebrow,
+.feature-project-content-eyebrow {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.feature-project-display-eyebrow {
+  color: var(--color-blue-light);
+}
+
+.feature-project-display-title {
+  margin-top: auto;
+  padding-top: 2rem;
+}
+
+.feature-project-display-title > h3 {
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 1.05;
+}
+
+.feature-project-university {
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+}
+
+.feature-project-degree {
+  margin-top: 0.25rem;
+  padding-bottom: 2rem;
+  color: var(--color-blue-soft);
+  font-size: 0.95rem;
+}
+
+/* The top border creates the divider above the compilation steps. */
+.feature-project-pipeline {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-blue-light);
+
+  color: var(--color-blue-soft);
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.95rem;
+}
+
+/* Right panel: the label and logo share the first row. */
+.feature-project-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "f-eb f-lg"
+    "f-tt f-tt"
+    "f-tg f-tg"
+    "f-lk f-lk";
+  align-content: start;
+  align-items: start;
+  gap: 1.5rem 1rem;
+
+  min-width: 0;
+  padding: clamp(1.5rem, 3vw, 3rem);
+}
+
+.feature-project-content-eyebrow {
+  grid-area: f-eb;
+  color: var(--color-dark);
+}
+
+/* Short blue line below "UNDERGRADUATE THESIS". */
+.feature-project-content-eyebrow::after {
+  content: "";
+  display: block;
+  width: 2.75rem;
+  height: 0.1875rem;
+  margin-top: 0.75rem;
+  background-color: var(--color-accent);
+}
+
+.feature-project-logo {
+  grid-area: f-lg;
+  justify-self: end;
+}
+
+/* The navy backing shows through the transparent parts of the SVG. */
+.feature-project-logo > img {
+  display: block;
+  width: clamp(4rem, 6vw, 5.5rem);
+  height: auto;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: var(--color-dark);
+}
+
+.feature-project-thesis-title {
+  grid-area: f-tt;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(1.375rem, 2.1vw, 2rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* Technology tags wrap onto another line when needed. */
+.feature-project-tags {
+  grid-area: f-tg;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.feature-project-tags > li {
+  padding: 0.35em 0.85em;
+  border-radius: 1rem;
+  background-color: var(--color-blue-soft);
+  color: var(--color-navy);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.feature-project-link {
+  grid-area: f-lk;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
 }
 
 /* ==============================

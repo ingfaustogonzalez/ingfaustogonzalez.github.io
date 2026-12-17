@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1120" role="img" aria-labelledby="title">
+  <title id="title">PLC-UC ladder logic logo</title>
+  <g fill="none" stroke="#bdbdbd" stroke-width="20" stroke-linecap="butt" stroke-linejoin="round">
+    <path id="rails" d="M39 20V1100 M1362 24V1102"/>
+    <path id="open-contact" d="M237 43V323 M370 43V323"/>
+    <path id="upper-rung" d="M39 184H237 M370 184H960 M1237 184H1362"/>
+    <path id="parallel-branch" d="M770 184V606H960 M1237 606H1362"/>
+    <path id="upper-coil" d="M1064 47 C1001 68 960 120 960 184 S1001 299 1064 318 M1132 47 C1196 69 1237 120 1237 184 S1196 299 1132 318"/>
+    <path id="lower-coil" d="M1064 469 C1001 490 960 542 960 606 S1001 721 1064 740 M1132 469 C1196 491 1237 542 1237 606 S1196 721 1132 740"/>
+  </g>
+</svg>

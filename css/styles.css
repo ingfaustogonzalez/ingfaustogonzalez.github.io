@@ -361,10 +361,7 @@ header {
     "p-eb p-eb"
     "p-hd p-hd"
     "p-sh p-sh"
-    "p-mc p-mc"
-    "p-sc p-sc"
-    "p-sc p-sc"
-    "p-sc p-sc";
+    "p-mc p-mc";
 }
 
 .projects-eyebrow {
@@ -623,6 +620,81 @@ header {
   font-family: "Montserrat", sans-serif;
   font-size: 1rem;
   font-weight: 700;
+}
+
+/* ==============================
+   COURSEWORK GALLERY
+   ============================== */
+
+.coursework-gallery {
+  grid-column: 1 / -1; /* Span both columns of #projects. */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "cwtl cwcl"
+    "cwct cwct";
+  align-items: center;
+  column-gap: 2rem;
+  row-gap: 2.25rem;
+  margin-top: 2rem;
+  margin-top: 2rem;
+  padding: clamp(1.5rem, 3vw, 3rem);
+  font-family: "Montserrat", sans-serif;
+
+  background-color: var(--color-surface);
+  border-radius: 1rem;
+}
+
+.coursework-title {
+  grid-area: cwtl;
+}
+
+.coursework-title > h3 {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.coursework-card-link {
+  grid-area: cwcl;
+  justify-self: end;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.coursework-card-table {
+  grid-area: cwct;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2rem;
+}
+
+/* Each assignment has three columns: title, demo, and source code. */
+.coursework-card-table-element {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  column-gap: clamp(1rem, 3vw, 3rem);
+  padding: 1rem clamp(0.75rem, 2vw, 2rem) 1rem 0.75rem;
+  border-top: 1px solid var(--color-border);
+}
+
+/* Shade both assignments in every even-numbered row. */
+.coursework-card-table > .coursework-card-table-element:nth-child(4n + 3),
+.coursework-card-table > .coursework-card-table-element:nth-child(4n + 4) {
+  background-color: var(--color-background);
+}
+
+.coursework-card-table-element-title > p {
+  color: var(--color-navy);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.coursework-card-table-element a {
+  font-size: 0.95rem;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 /* ==============================

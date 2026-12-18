@@ -361,7 +361,10 @@ header {
     "p-eb p-eb"
     "p-hd p-hd"
     "p-sh p-sh"
-    "p-mc p-mc";
+    "p-mc p-mc"
+    "p-sc p-sc"
+    "p-sc p-sc"
+    "p-sc p-sc";
 }
 
 .projects-eyebrow {
@@ -537,6 +540,89 @@ header {
   font-family: "Montserrat", sans-serif;
   font-size: 1rem;
   font-weight: 600;
+}
+
+/* Small project cards fill one column each in the Projects grid. */
+.project-card {
+  grid-column: span 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1rem;
+  background-color: var(--color-surface);
+}
+
+.project-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  min-height: 6.5rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background-color: var(--color-blue-soft);
+}
+
+.project-card-eyebrow {
+  color: var(--color-muted);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.project-card-logo {
+  color: var(--color-navy);
+  font-family: "Montserrat", sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.project-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.875rem;
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.project-card-title > h3 {
+  color: var(--color-navy);
+  font-size: 1.625rem;
+  line-height: 1.2;
+}
+
+.project-card-subtitle,
+.project-card-description {
+  color: var(--color-muted);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.project-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin-top: auto; /* Align the tags near the bottom of paired cards. */
+  padding-top: 1.5rem;
+}
+
+.project-card-tags > li {
+  padding: 0.35em 0.85em;
+  border-radius: 1rem;
+  background-color: var(--color-blue-soft);
+  color: var(--color-navy);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.project-card-link {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
 }
 
 /* ==============================

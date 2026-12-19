@@ -698,6 +698,34 @@ header {
 }
 
 /* ==============================
+   GIT AND GITHUB PRACTICE
+   ============================== */
+
+.git-and-github-practice {
+  grid-column: 1 / -1; /* Span both columns of #projects. */
+  display: grid;
+  row-gap: 2rem;
+
+  margin-top: 2rem;
+  padding: clamp(1.5rem, 3vw, 3rem);
+  border-radius: 1rem;
+  background-color: var(--color-surface);
+  font-family: "Montserrat", sans-serif;
+}
+
+.git-and-github-card-table {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 2rem;
+  row-gap: 1.5rem;
+}
+
+.git-and-github-card-table-element > a {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* ==============================
    FOOTER
    ============================== */
 
